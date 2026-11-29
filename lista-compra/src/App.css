@@ -1,0 +1,171 @@
+.contenedor {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.tarjeta {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #1f2937;
+}
+
+/* Formulario de alta */
+.formulario {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.campo {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+}
+
+.campo:hover {
+  border-color: #94a3b8;
+}
+
+.campo:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Botones */
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.15s, box-shadow 0.15s;
+}
+
+button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.35);
+}
+
+.boton-agregar {
+  padding: 0.6rem 1rem;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.boton-agregar:hover {
+  background: #1d4ed8;
+}
+
+/* Barra con contador y botón de orden */
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 0.5rem;
+}
+
+.contador {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.boton-ordenar {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1f2937;
+  font-size: 0.9rem;
+}
+
+.boton-ordenar:hover {
+  background: #e2e8f0;
+}
+
+/* Lista de productos */
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.item-contenido {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.item-contenido input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.nombre {
+  font-size: 1rem;
+  color: #1f2937;
+  overflow-wrap: anywhere;
+}
+
+/* Producto ya comprado: tachado y gris */
+.comprado {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.boton-eliminar {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 0.85rem;
+}
+
+.boton-eliminar:hover {
+  background: #fee2e2;
+}
+
+.vacio {
+  text-align: center;
+  color: #6b7280;
+  padding: 1.5rem 0;
+  margin: 0;
+}
+
+@media (max-width: 420px) {
+  .formulario {
+    flex-direction: column;
+  }
+
+  .tarjeta {
+    padding: 1rem;
+  }
+}
