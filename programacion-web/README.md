@@ -1,6 +1,6 @@
 # Programación Web — Prácticas
 
-Prácticas de la materia **Programación Web** del **ITLA**. Cada carpeta corresponde a una práctica. Las primeras cuatro usan **HTML, CSS y JavaScript**. La Práctica 6 usa **Node.js y Express** para crear una API REST.
+Prácticas de la materia **Programación Web** del **ITLA**. Las primeras cuatro usan **HTML, CSS y JavaScript**. Las prácticas 6 a 8 desarrollan una API REST con **Node.js y Express** y agregan persistencia con **MongoDB** y autenticación con **JWT**.
 
 | | |
 |---|---|
@@ -19,6 +19,9 @@ Prácticas de la materia **Programación Web** del **ITLA**. Cada carpeta corres
 | [Práctica 3](./practica-3/) | Lista de la compra e interactividad del portafolio | JavaScript puro: CRUD en el DOM, orden, contador, modo oscuro y *likes* | Intermedio |
 | [Práctica 4](./practica-4/) | Explorador de personajes | `fetch`, `async/await`, búsqueda, paginación y renderizado dinámico con la API de Rick and Morty | Intermedio |
 | [Práctica 6](./practica-6/) | API REST de productos | Node.js, Express, CRUD en memoria y respuestas HTTP en JSON | Intermedio |
+| [Práctica 7](./practica-7/) | API de productos con MongoDB | Persistencia y validación de productos con Mongoose | Intermedio |
+| [Práctica 8](./practica-8/) | Arquitectura MVC y JWT | Registro, inicio de sesión y protección de las rutas que modifican productos | Intermedio |
+| [Asignación 3](./asignacion%203/lista-compra/README.md) | Lista de la compra con React | Componentes, estado y persistencia con `localStorage` | Intermedio |
 
 ---
 
@@ -29,6 +32,8 @@ Prácticas de la materia **Programación Web** del **ITLA**. Cada carpeta corres
 - **Práctica 3** incorpora JavaScript puro en dos partes: la interactividad del portafolio (modo oscuro, contador de *likes* y biografía expandible) y una lista de la compra completa con operaciones sobre el DOM.
 - **Práctica 4** consume una API REST pública con `fetch` y `async/await`, y agrega búsqueda, paginación, estados de carga y manejo de errores.
 - **Práctica 6** implementa una API REST con Express que valida los campos obligatorios y usa códigos HTTP para comunicar el resultado de cada operación.
+- **Práctica 7** conecta la API a MongoDB mediante Mongoose para conservar los productos.
+- **Práctica 8** organiza la API con MVC, guarda las contraseñas con bcrypt y emite tokens JWT de una hora.
 
 ---
 
@@ -262,6 +267,16 @@ Consulta el [README de la Práctica 6](./practica-6/README.md) para ver los coma
 
 ---
 
+## Práctica 7 — API de productos con MongoDB
+
+El catálogo se guarda en la colección `productos`. El [README de la Práctica 7](./practica-7/README.md) explica la conexión a MongoDB y cómo probar el CRUD.
+
+## Práctica 8 — Arquitectura MVC y autenticación con JWT
+
+Las consultas de productos son públicas. Para crear, actualizar o eliminar productos, el cliente debe iniciar sesión y enviar su token. El [README de la Práctica 8](./practica-8/README.md) incluye la configuración, los cuerpos JSON y el flujo de pruebas en Postman.
+
+---
+
 ## Cómo ejecutar los proyectos
 
 Las prácticas 1 a 4 usan HTML, CSS y JavaScript y se pueden abrir en el navegador.
@@ -279,6 +294,10 @@ Las prácticas 1 a 4 usan HTML, CSS y JavaScript y se pueden abrir en el navegad
 Para la Práctica 4 se recomienda usar un servidor local si el navegador restringe las peticiones desde `file://`.
 
 Para la Práctica 6, entra en `programacion-web/practica-6`, instala las dependencias con `npm ci` y ejecuta `npm run dev`.
+
+Para las prácticas [7](./practica-7/README.md) y [8](./practica-8/README.md), configura MongoDB y el archivo `.env` según sus instrucciones. En la carpeta de la práctica, ejecuta `npm ci` y `npm start`.
+
+La [lista de la compra con React](./asignacion%203/lista-compra/README.md) se ejecuta desde su propia carpeta con `npm ci` y `npm run dev`.
 
 ---
 

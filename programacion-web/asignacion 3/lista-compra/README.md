@@ -10,7 +10,7 @@ Aplicación web sencilla para anotar los productos que necesitas comprar. Está 
 ## Instalación
 
 ```bash
-npm install
+npm ci
 ```
 
 ## Ejecución
@@ -21,10 +21,11 @@ npm run dev
 
 Luego abre la URL que muestra la terminal (por defecto `http://localhost:5173`).
 
-Para generar la versión de producción:
+Ejecuta los comandos desde `programacion-web/asignacion 3/lista-compra`. Para generar y previsualizar la versión de producción, usa estos comandos.
 
 ```bash
 npm run build
+npm run preview
 ```
 
 ## Funcionalidades

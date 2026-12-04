@@ -41,7 +41,7 @@ practica-1/
 └── scatter_avocado.png
 ```
 
-Al ejecutar la aplicación, Matplotlib genera `scatter_avocado.png` en esta misma carpeta. El archivo que ya está en el repositorio se conserva; las nuevas generaciones quedan ignoradas por el `.gitignore` de la práctica.
+Al ejecutar la aplicación, Matplotlib guarda el gráfico en `scatter_avocado.png`. Si el archivo ya existe en la carpeta, se sobrescribe con el gráfico nuevo.
 
 ### Tecnologías utilizadas
 
@@ -91,7 +91,7 @@ practica-2/
 - Pandas para leer, limpiar y consultar el archivo CSV.
 - Matplotlib para crear el gráfico de barras.
 - PyQt5 para la interfaz gráfica de escritorio.
-- `.gitignore` excluye archivos generados, entornos virtuales y cachés locales.
+- `.gitignore` excluye la caché y los archivos compilados de Python.
 
 ### Cómo ejecutar la práctica
 
@@ -111,5 +111,5 @@ El CSV debe permanecer junto al script. El gráfico se basa en `release_year`; s
 - Cada práctica vive en su propia carpeta: `practica-N`.
 - Los datos fuente necesarios para ejecutar cada práctica se guardan junto al código.
 - Cada práctica incluye su propio `.gitignore` cuando genera archivos locales.
-- Los archivos generados, entornos virtuales y cachés locales no se incluyen en Git.
+- La Práctica 1 incluye una copia del gráfico generado. Ambas prácticas ignoran la caché de Python.
 - Las dependencias se instalan con `pip` y se documentan en el README de la práctica correspondiente.

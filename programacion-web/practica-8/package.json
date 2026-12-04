@@ -1,0 +1,17 @@
+{
+  "name": "practica-8-api-productos",
+  "version": "1.0.0",
+  "description": "Practica 8 - API de productos con MVC y autenticacion JWT",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1"
+  }
+}

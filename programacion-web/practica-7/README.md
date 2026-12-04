@@ -1,4 +1,4 @@
-# Práctica 7 — API de productos con MongoDB
+# Práctica 7 - API de productos con MongoDB
 
 API en Node.js, Express y Mongoose para listar, consultar, crear, actualizar y eliminar productos. Los datos se guardan en MongoDB local (base de datos `tienda`, colección `productos`).
 
@@ -19,7 +19,7 @@ PORT=3000
 ## Cómo ejecutar
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
@@ -36,3 +36,7 @@ Ejecuta los comandos desde `programacion-web/practica-7`. La API responde en `ht
 | DELETE | `/productos/:id` | Eliminar un producto y devolver sus datos | `200`, `400`, `404` |
 
 Para `POST` y `PUT`, envía `Content-Type: application/json` y un cuerpo con `nombre`, `descripcion` y `precio`. Si falta un campo obligatorio o la validación falla, la API devuelve `400`. Si el id tiene formato inválido, devuelve `400`. Si el producto no existe, devuelve `404`.
+
+El campo `_id` aparece al crear o consultar un producto. Úsalo en lugar de `:id` en las rutas que trabajan con un producto específico.
+
+La [Práctica 8](../practica-8/README.md) reorganiza esta API con MVC y agrega autenticación JWT para las operaciones que modifican productos.

@@ -22,3 +22,5 @@ Ejecuta los comandos desde `programacion-web/practica-6`. La API responde en `ht
 | DELETE | `/productos/:id` | Eliminar un producto y devolver sus datos | `200`, `404` |
 
 Para `POST` y `PUT`, envía `Content-Type: application/json` y un cuerpo con `nombre`, `descripcion` y `precio`. Si falta un campo obligatorio, la API devuelve `400`. Si el ID consultado, actualizado o eliminado no existe, devuelve `404`.
+
+La [Práctica 7](../practica-7/README.md) continúa esta API y guarda el catálogo en MongoDB.
