@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard de análisis — Netflix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="contenedor-pagina">
+    <header class="encabezado-principal">
+      <h1 class="titulo-principal">Dashboard de análisis — <span>Netflix</span></h1>
+      <p class="subtitulo-principal">Vista interactiva del catálogo publicada en Tableau.</p>
+    </header>
+
+    <section class="cuadricula-kpi" aria-label="Resumen de métricas">
+      <div class="tarjeta-kpi">
+        <span class="valor-kpi">6,234</span>
+        <span class="etiqueta-kpi">Títulos en total</span>
+      </div>
+      <div class="tarjeta-kpi">
+        <span class="valor-kpi acento">4,265</span>
+        <span class="etiqueta-kpi">Películas · 68 %</span>
+      </div>
+      <div class="tarjeta-kpi">
+        <span class="valor-kpi">1,969</span>
+        <span class="etiqueta-kpi">Series · 32 %</span>
+      </div>
+      <div class="tarjeta-kpi">
+        <span class="valor-kpi">Dramas</span>
+        <span class="etiqueta-kpi">Categoría principal</span>
+      </div>
+    </section>
+
+    <main>
+      <section class="tarjeta-dashboard" aria-label="Dashboard Netflix">
+        <div class="barra-herramientas">
+          <div class="barra-izquierda">Dashboard Netflix</div>
+          <span class="barra-sugerencia">Pasa el cursor sobre las barras</span>
+        </div>
+
+        <div class="contenedor-dashboard">
+          <!-- Inserción original de Tableau (sin modificar la gráfica) -->
+          <div class='tableauPlaceholder' id='viz1797088961135' style='position: relative'><noscript><a href='#'><img alt='Dashboard Netflix ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;X4&#47;X4W7KCR3T&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='path' value='shared&#47;X4W7KCR3T' /> <param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;X4&#47;X4W7KCR3T&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='es-ES' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797088961135');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='977px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
