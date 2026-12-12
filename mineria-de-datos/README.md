@@ -1,6 +1,6 @@
 # Minería de Datos — Prácticas
 
-Repositorio de prácticas de la materia **Minería de Datos** del **ITLA**, organizadas por número y tema. Las prácticas trabajan con conjuntos de datos reales y presentan sus estadísticas y visualizaciones en aplicaciones de escritorio hechas con Python.
+Repositorio de prácticas y entregas de la materia **Minería de Datos** del **ITLA**, organizadas por número y tema. Trabajan con conjuntos de datos reales y presentan sus estadísticas y visualizaciones tanto en aplicaciones de escritorio hechas con Python como en dashboards interactivos con Tableau.
 
 | | |
 |---|---|
@@ -16,6 +16,7 @@ Repositorio de prácticas de la materia **Minería de Datos** del **ITLA**, orga
 |---|---|---|---|
 | [Práctica 1](./practica-1/) | Análisis de aguacates | Exploración de datos, tablas resumen y gráfico de dispersión con Python | Básico |
 | [Práctica 2](./practica-2/) | Catálogo de Netflix | Estadísticos básicos y comparación anual de películas y series | Básico |
+| [Parte I (Tableau)](./Parte%20I%20(Tableau)/) | Dashboard de Netflix (Proyecto parcial) | Página web con tarjetas KPI e inserción interactiva de Tableau Public | Intermedio |
 
 ---
 
@@ -106,9 +107,41 @@ El CSV debe permanecer junto al script. El gráfico se basa en `release_year`; s
 
 ---
 
+## Parte I (Tableau) — Dashboard de análisis de Netflix (Proyecto parcial)
+
+**Objetivo:** presentar de forma visual e interactiva el análisis del catálogo de Netflix mediante un dashboard publicado en Tableau Public, integrado en una página web estática con un resumen de métricas clave (KPI).
+
+### Contenido de la página
+
+- Encabezado principal (**Dashboard de análisis — Netflix**) y subtítulo descriptivo.
+- Cuadrícula de tarjetas de resumen KPI: `6,234` títulos en total, `4,265` películas (68 %), `1,969` series (32 %) y `Dramas` como categoría principal.
+- Contenedor del dashboard con barra superior informativa y la inserción interactiva original de Tableau Public.
+- Diseño oscuro y responsivo adaptable a pantallas de escritorio, tablet y móvil.
+
+### Estructura de archivos
+
+```text
+Parte I (Tableau)/
+├── index.html
+└── css/
+    └── styles.css
+```
+
+### Tecnologías utilizadas
+
+- HTML5 para la estructura semántica de la página.
+- CSS3 (`css/styles.css`) con variables CSS, Flexbox, CSS Grid, media queries para diseño responsivo y clases/comentarios en español.
+- Tableau Public (`viz_v1.js`) para la visualización interactiva embebida.
+
+### Cómo visualizar la entrega
+
+Abre el archivo `Parte I (Tableau)/index.html` directamente en cualquier navegador web moderno. Se requiere conexión a internet para cargar la tipografía `Inter` desde Google Fonts y el dashboard interactivo desde Tableau Public.
+
+---
+
 ## Convenciones del repositorio
 
-- Cada práctica vive en su propia carpeta: `practica-N`.
+- Cada práctica vive en su propia carpeta: `practica-N`, y las entregas parciales en su carpeta correspondiente (como `Parte I (Tableau)`).
 - Los datos fuente necesarios para ejecutar cada práctica se guardan junto al código.
 - Cada práctica incluye su propio `.gitignore` cuando genera archivos locales.
 - La Práctica 1 incluye una copia del gráfico generado. Ambas prácticas ignoran la caché de Python.
