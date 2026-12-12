@@ -14,7 +14,7 @@ Este repositorio reúne los mini proyectos y prácticas que iré realizando en e
 | Materia | Descripción | Prácticas actuales |
 |---|---|---|
 | [Programación Web](./programacion-web/README.md) | Desarrollo web con HTML, CSS, JavaScript y React. Consumo de APIs y desarrollo de una API con Express, MongoDB y JWT. | [Práctica 1](./programacion-web/practica-1/), [Práctica 2](./programacion-web/practica-2/), [Práctica 3](./programacion-web/practica-3/), [Práctica 4](./programacion-web/practica-4/), [Práctica 6](./programacion-web/practica-6/), [Práctica 7](./programacion-web/practica-7/), [Práctica 8](./programacion-web/practica-8/) |
-| [Minería de Datos](./mineria-de-datos/README.md) | Prácticas de exploración y visualización de datos con Python. | [Práctica 1: análisis de aguacates](./mineria-de-datos/practica-1/), [Práctica 2: catálogo de Netflix](./mineria-de-datos/practica-2/) |
+| [Minería de Datos](./mineria-de-datos/README.md) | Prácticas de exploración y visualización de datos con Python y Tableau. | [Práctica 1: análisis de aguacates](./mineria-de-datos/practica-1/), [Práctica 2: catálogo de Netflix](./mineria-de-datos/practica-2/), [Parte I (Tableau): dashboard de Netflix](./mineria-de-datos/Parte%20I%20(Tableau)/) |
 
 ---
 
@@ -37,6 +37,7 @@ Consulta el [README de Programación Web](./programacion-web/README.md) para ver
 
 - **Práctica 1 — Análisis de aguacates:** aplicación de escritorio en Python que lee un CSV, resume dimensiones y precios, muestra registros en tablas y grafica el precio promedio por año y región.
 - **Práctica 2 — Análisis del catálogo de Netflix:** aplicación de escritorio en Python que explora los datos del catálogo, presenta estadísticos y compara la cantidad de películas y series por año de lanzamiento.
+- **Parte I (Tableau) — Dashboard de análisis de Netflix (Proyecto parcial):** página web estática con tarjetas de resumen KPI y la inserción interactiva del dashboard publicado en Tableau Public.
 
 Consulta el [README de Minería de Datos](./mineria-de-datos/README.md) para ver dependencias e instrucciones de ejecución.
 
@@ -59,6 +60,7 @@ proyectos-itla/
 │   └── asignacion 3/lista-compra/
 └── mineria-de-datos/
     ├── README.md
+    ├── Parte I (Tableau)/
     ├── practica-1/
     └── practica-2/
 ```
